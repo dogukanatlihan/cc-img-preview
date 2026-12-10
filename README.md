@@ -133,6 +133,12 @@ if [[ $TERM_PROGRAM == rex && -z $TMUX && -z $STY ]]; then
 fi
 ```
 
+In PowerShell on Windows, put this line in your profile, the file `$PROFILE` names. It counts where Claude Code is started from PowerShell:
+
+```powershell
+if ($env:TERM_PROGRAM -eq 'rex' -and -not $env:TMUX) { $env:CLAUDE_CODE_FORCE_TERMINAL_IMAGES = '1' }
+```
+
 Then open a new Rex pane and start Claude Code there. Do not set the variable for every terminal: in one that draws no kitty placeholders you get a box in place of each picture. That is also why the lines leave out tmux and GNU screen.
 
 The same lines, with the other terminal's `TERM_PROGRAM`, work for any terminal that draws kitty graphics with Unicode placeholders. In Rex a transparent picture keeps its transparent parts.
