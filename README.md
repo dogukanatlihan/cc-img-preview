@@ -125,7 +125,7 @@ The mod knows iTerm2 by the `TERM_PROGRAM` and `LC_TERMINAL` variables. It uses 
 
 Rex draws kitty graphics, Unicode placeholders included, which is the way Claude Code draws a mod's picture. But Claude Code draws that way only in the terminals it knows by name (kitty and Ghostty), so in Rex the mod's test picture is refused and you get block characters.
 
-Claude Code has a switch for such a terminal: the environment variable [`CLAUDE_CODE_FORCE_TERMINAL_IMAGES`](https://code.claude.com/docs/en/env-vars). Claude Code reads it when it starts, so the mod cannot set it for you. Set it for Rex alone, in `~/.zshenv` (or the file your shell reads for every shell):
+Claude Code has a switch for such a terminal: the environment variable [`CLAUDE_CODE_FORCE_TERMINAL_IMAGES`](https://code.claude.com/docs/en/env-vars). Claude Code reads it when it starts, so the mod cannot set it for you. Set it for Rex alone, with these lines in `~/.zshenv` for zsh or `~/.bashrc` for bash (or the file your shell reads for every shell):
 
 ```
 if [[ $TERM_PROGRAM == rex && -z $TMUX && -z $STY ]]; then
