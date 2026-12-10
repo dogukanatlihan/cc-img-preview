@@ -2,13 +2,16 @@
 
 Versions follow [Semantic Versioning](https://semver.org). The version is the one in `.claude-plugin/plugin.json`, and each release has a git tag: `cc-img--v<version>` from 0.2.1 on (the form `claude plugin tag` makes), `v<version>` before that.
 
-## Unreleased
+## 0.2.5 - 2026-12-10
+
+Open for contributions, tested by CI, and the Rex setting for PowerShell and bash.
 
 - The repository is open for contributions: `CONTRIBUTING.md`, `SECURITY.md`, issue forms (one to report how the mod looks on a terminal) and a pull request template.
 - README: Ghostty 1.3.1 on macOS seen drawing real pixels with no setting.
 - README: a Screenshots section, a diagram of the Windows painter, and a call for kitty testers.
 - README: the PowerShell line that sets `CLAUDE_CODE_FORCE_TERMINAL_IMAGES` for Rex on Windows, and `~/.bashrc` named as the file for bash.
 - New: CI on GitHub Actions. It runs the tests on Linux, macOS and Windows, compiles the Windows painter with Windows PowerShell 5.1, and makes one thumbnail with the Windows helper.
+- No change to what the mod does.
 
 ## 0.2.4 - 2026-11-18
 
